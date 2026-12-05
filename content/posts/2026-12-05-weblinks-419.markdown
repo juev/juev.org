@@ -1,0 +1,45 @@
+---
+title: "Ссылки #419"
+date: 2026-12-05T09:51:20+03:00
+image: https://static.juev.org/images/links.jpg
+tags:
+  - links
+---
+
+На этой неделе в подборке: eBPF-подход к политикам для агентских систем, постквантовый обмен ключами в Tailscale, призыв к исследованиям через сборку работающих систем и общий семейный код как защита от мошенников.
+
+## 🤖 Агенты
+
+**[Agent Harnesses Need Their eBPF · InfraAI & LDOS Blog](https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/)**
+ext — безопасная расширяемая среда для агентских систем, вдохновлённая eBPF: агенты сами пишут политики управления собственным выполнением. Перед загрузкой проверяющая система доказывает, что каждая политика соблюдает заданные правила. Авторы сообщают, что ни в одном из более чем 550 прогонов заданные правила не нарушались.
+
+## 💻 Разработка
+
+**[Systems research is the job · rakyll.org](https://rakyll.org/systems-research/)**
+Исследования систем снова требуют создавать работающие системы: сборка помогает разобраться в их устройстве и исследовать новые идеи. Этот подход напоминает ранние этапы развития технологий, когда понимание приходило через практическую работу.
+
+## 🔍 Приватность
+
+**[Your family should have a shared two-factor authentication code – Terence Eden’s Blog](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/)**
+Общий семейный код двухфакторной аутентификации предлагается использовать, чтобы отличать настоящие сообщения родственников от мошеннических. В приведённой схеме злоумышленник пишет с нового номера, выдаёт себя за ребёнка и постепенно пытается получить деньги или банковские данные.
+
+## А ещё
+
+- [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)
+- [Forge V2.0: Cluster-Scale Agentic RL Systems and Algorithms Behind MiniMax M4](https://huggingface.co/blog/MiniMaxAI/forge-v2)
+- [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
+- [Cryptographic Algorithm Plans and Recommendations - Let's Encrypt](https://letsencrypt.org/2026/12/03/crypto-algorithms)
+- [Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses | Requesty](https://www.requesty.ai/blog/claude-5-minute-prompt-cache)
+- [マリウス . How I Publish This Website](https://xn--gckvb8fzb.com/how-i-publish-this-website/)
+- [Gemini Neon Review: Google Is Back | DoltHub Blog](https://dolthub.com/blog/2026-12-01-gemini-neon-review/)
+- [Upgrading to hledger 2 - hledger](https://hledger.org/upgrading.html)
+- [Bramble · A password manager that syncs between your devices](https://bramble.sh/)
+- [A Visual Guide to Agent Harnesses - by Maarten Grootendorst](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses)
+- [Zulip — organized team chat](https://zulip.com/)
+- [[2611.33896] Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896)
+
+---
+
+За прошедшую неделю собрал 33 ссылки.
+
+Хорошей вам недели!
