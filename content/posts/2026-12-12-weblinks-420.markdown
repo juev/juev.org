@@ -1,0 +1,49 @@
+---
+title: "Ссылки #420"
+date: 2026-12-12T10:25:24+03:00
+image: https://static.juev.org/images/links.jpg
+tags:
+  - links
+---
+
+На этой неделе в подборке: самостоятельный запрос журналов вместо готовой памяти агентов, автономная LoRa-связь с альпийской хижиной, привязка сетевых пакетов к процессам в Wireshark 5.0 и рекуррентный проход через слои Qwen с ростом результатов без регрессий.
+
+## 🤖 Агенты
+
+**[The bitter lesson for agent memory - Hatchery](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)**
+Подход Hatchery предлагает агентам самостоятельно запрашивать собственные журналы событий вместо использования заранее подготовленной системы памяти. По заявлению статьи, этот способ показывает лучшие результаты на основных тестах памяти для агентов и масштабируется вместе с их интеллектом.
+
+## 🖥️ Инфраструктура
+
+**[No Internet, No Problem: LoRa for an Off-Grid Alpine Hut | Jakob Maier](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)**
+Для связи горной хижины с домом родителей без доступа к интернету собрана автономная LoRa-линия на ESP32 и радиомодуле EBYTE E32. Краткое описание подтверждает только использование этих компонентов и назначение связи; дальность, условия работы и результаты испытаний не указаны.
+
+## 🛠️ Инструменты
+
+**[Wireshark 5.0 connects packets to the processes behind them | Network World](https://www.networkworld.com/article/4256973/wireshark-5-0-connects-packets-to-the-processes-behind-them.html)**
+Wireshark 5.0 связывает сетевые пакеты с процессами, которые их отправили или получили, дополняя привычный анализ содержимого трафика сведениями о программах. Раньше определение такого приложения обычно было отдельной задачей; статья сообщает о новой возможности, но не описывает её ограничения или работу в конкретных случаях.
+
+## 🤖 ИИ
+
+**[Qwen 4 Is Looped! +18.3 pts on LiveCodeBench, +6.7 pts on AIME, and Zero Regressions (With Zero LoRA Weights) | Jason Titus](https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/)**
+В Qwen4-35B-A3B повторный проход через средние 16 слоёв модели с адаптером рекуррентности размером 22,8 МБ повысил результат LiveCodeBench v6 на 18,3 процентного пункта и AIME 2024 — на 6,7. На восьми тестах, охвативших 681 задачу, автор не обнаружил ухудшений; результат относится к проверенным тестам и не доказывает отсутствия регрессий в других случаях.
+
+## А ещё
+
+- [What's new in Pocket ID v3 | Pocket ID](https://pocket-id.org/blog/pocket-id-v3?ref=selfh.st)
+- [Hermes и DeepSeek: как создать ИИ-агента за $2 без подписки](https://wanttopay.net/blog/svyazka-hermes-i-deepseek)
+- [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3)
+- [GitHub - evilmartians/martian-explainer: Martian Explainer: review code changes by aspects in a local web UI · GitHub](https://github.com/evilmartians/martian-explainer)
+- [Unhobbling agent harnesses / claude.dev Blog](https://claude.dev/blog/unhobbling-agent-harnesses/)
+- [Cloudflare CLI (cf) 1.0 is now generally available · Changelog](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
+- [opsh — Operator Shell](https://opsh.dev/)
+- [GitHub - MiniMax-AI/MFlashKV · GitHub](https://github.com/MiniMax-AI/MFlashKV)
+- [GitHub - SPIN-UMass/ccs26-circumvolve: This repository contains artifacts for the ACM CCS 2026 Paper "CircumVolve: Automated Discovery of Censorship Evasion Strategies Using Large Language Models" · GitHub](https://github.com/SPIN-UMass/ccs26-circumvolve)
+- [LLMs can natively read and write entire vector databases · GitHub](https://gist.github.com/jxmorris12/e46b73b75415f98a3e25c435a5d6f8d8)
+- [GitHub - jasontitus/loopedqwen: Looped Qwen3.8 MLX experiment, benchmark evidence, and reproduction handoff · GitHub](https://github.com/jasontitus/loopedqwen)
+
+---
+
+За прошедшую неделю собрал 23 ссылки.
+
+Хорошей вам недели!
