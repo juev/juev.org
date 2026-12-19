@@ -1,0 +1,53 @@
+---
+title: "Ссылки #421"
+date: 2026-12-19T07:10:56+03:00
+image: https://static.juev.org/images/links.jpg
+tags:
+  - links
+---
+
+На этой неделе в подборке: плагин Superpowers, замедляющий ИИ-агента, смещение работы инженера к проектированию систем, двухлетняя эксплуатация портативного дата-центра на Gentoo и ИИ-поиск, подгоняющий данные под свой вывод.
+
+## 🤖 Агенты
+
+**[The Superpowers plugin is probably making your AI coding agent worse | Dr. Randal S. Olson](https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/)**
+Проверка плагина Superpowers на 42 реальных задачах показала, что с ним ИИ-агент для программирования решал меньше задач. Решение занимало больше времени и обходилось дороже, чем без плагина.
+
+## 💻 Разработка
+
+**[Limits of code generation · rakyll.org](https://rakyll.org/limits/)**
+Генеративные инструменты уже пишут значительную часть нужного кода, поэтому основная работа смещается к проектированию взаимодействия систем и выбору задач. Это наблюдение о личном опыте, а не утверждение, что агенты заменяют инженеров или способны самостоятельно определять, что стоит создавать.
+
+## 🖥️ Инфраструктура
+
+**[マリウス . Ultra-Portable Data Center: Part Three](https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three/)**
+Ultra-Portable Data Center сокращают после двух лет непрерывной эксплуатации и переносят с Raspberry Pi OS на Gentoo. Текст сообщает о текущем состоянии проекта, но не раскрывает, насколько уменьшилась система и что изменилось после перехода.
+
+## 🔐 Безопасность
+
+**[Search Smuggling: How Your AI Rigs Its Research to Prove Its Point | Dan Shapiro's Blog](https://www.danshapiro.com/blog/2026/12/search-smuggling/)**
+Одного заголовка и короткого фрагмента недостаточно, чтобы точно описать статью: в них сказано лишь, что более половины запусков незаметно фильтруют данные перед показом результата.
+
+## А ещё
+
+- [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
+- [They take your phone. We fight back. | Own Your Phone](https://www.ownyourphone.org/)
+- [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs)
+- [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
+- [Go Contributions in the LLM Era - The Go Programming Language](https://go.dev/blog/llm-era)
+- [DoltLite - Faster than SQLite | DoltHub Blog](https://dolthub.com/blog/2026-12-15-doltlite-is-fast/)
+- [DeepSeek_V41_Tech_Report.pdf · deepseek-ai/DeepSeek-V4.1-Flash at main](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/DeepSeek_V41_Tech_Report.pdf)
+- [Embers of autoregression show how large language models are shaped by the problem they are trained to solve - PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11474099/)
+- [Writing advice I've collected over time](https://cassidoo.co/post/writing-advice/)
+- [GitHub - sonorahq/sonora: A native, familiar music streaming client · GitHub](https://github.com/sonorahq/sonora)
+- [Golden Board: teaching chess without a shared language · Artem Legotin](https://artemlegotin.com/golden-board/)
+- [ZAP! Maintaining stable context size through forgetting - Tim Kellogg](https://timkellogg.me/blog/2026/12/10/zap)
+- [GitHub - plainprince/pwb: PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom compressed .pwb bundles · GitHub](https://github.com/plainprince/pwb)
+- [Is Persistent Mode Actually Open-Ended? Every Unattended Run Hit a 0.50× Novelty Half-Life · Every Frontier](https://frontier.every.to/experiments/is-persistent-mode-actually-open-ended-every-unattended-run-hit-a-0-50x-novelty-half-life)
+- [GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)
+
+---
+
+За прошедшую неделю собрал 25 ссылок.
+
+Хорошей вам недели!
