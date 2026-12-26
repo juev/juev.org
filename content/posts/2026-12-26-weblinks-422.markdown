@@ -1,0 +1,51 @@
+---
+title: "Ссылки #422"
+date: 2026-12-26T07:11:29+03:00
+image: https://static.juev.org/images/links.jpg
+tags:
+  - links
+---
+
+На этой неделе в подборке: Go-суппликант Wi-Fi для gokrazy, хэндбук по prefix- и KV-кэшированию, проверка safehttpx против DNS rebinding и постквантовые SSH-ключи в yubikey-agent.
+
+## 🖥️ Инфраструктура
+
+**[My vibe-coded Go WiFi supplicant gets me online! - Michael Stapelberg](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/)**
+Go-суппликант Wi‑Fi для gokrazy устраняет давний пробел платформы, где кроме ядра Linux всё программное обеспечение написано на Go, и заменяет прежнюю поддержку более долговечным решением. Он уже позволяет подключиться к Wi‑Fi, но расширение поддержки стандартов и устройств остаётся дальнейшей задачей.
+
+## 🤖 ИИ
+
+**[Хэндбук по Prefix & KV-кэшированию](https://kvhandbook.tech/ru/)**
+Хэндбук по prefix- и KV-кэшированию объясняет, как языковые модели переиспользуют контекст для ускорения ответов и снижения затрат. Он охватывает диапазон от памяти GPU до циклов агентных систем, показывая, где кэширование влияет на стоимость и скорость работы.
+
+## 🔐 Безопасность
+
+**[Research: Fetching and streaming user-provided URLs with safehttpx](https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/)**
+Проверка safehttpx 0.2.3 показывает, что его GET-хелперы валидируют и фиксируют публичные IP-адреса, снижая риск DNS rebinding при загрузке пользовательских URL. Однако они буферизуют ответы целиком, а локально приватные имена хостов в некоторых случаях могут отправляться в Google DNS, что создаёт отдельное ограничение.
+
+## 🔍 Приватность
+
+**[yubikey-agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)**
+yubikey-agent версии 0.2.0 умеет генерировать постквантовые ключи SSH. Функция работает на текущих YubiKey 4 и 5, а также на будущих YubiKey 6.
+
+## А ещё
+
+- [Atelier, not software factory | Redowan's Reflections](https://rednafi.com/ai/atelier-not-factory/)
+- [Embrace the suck](https://arslan.io/2026/12/25/embrace-the-suck/)
+- [Showing script status in Rex | Redowan's Reflections](https://rednafi.com/misc/script-status-rex/)
+- [Shirky: Situated Software](https://gwern.net/doc/technology/2004-03-30-shirky-situatedsoftware.html)
+- [The little detail that makes your website feel like an app — Marina Aísa](https://marinaaisa.com/blog/view-transitions/)
+- [People should be allowed to surf](https://cassidoo.co/post/surf-anonymously/)
+- [news/proofs-for-free](https://elm-lang.org/news/proofs-for-free)
+- [[2611.34923] Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923)
+- [Cut AI coding agent token costs with code graphs on Spanner | Google Cloud Blog](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)
+- [What actually breaks when Gmail drops third party accounts? | Fastmail](https://www.fastmail.com/blog/what-actually-breaks-when-gmail-drops-third-party-accounts/)
+- [GitHub - anthropics/rattle · GitHub](https://github.com/anthropics/rattle)
+- [INTELLECT-4](https://www.primeintellect.ai/blog/intellect-4)
+- [Introducing Claude Conjectures \ Anthropic](https://www.anthropic.com/conjectures)
+
+---
+
+За прошедшую неделю собрал 26 ссылок.
+
+Хорошей вам недели!
