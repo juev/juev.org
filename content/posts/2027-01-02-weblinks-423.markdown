@@ -1,0 +1,52 @@
+---
+title: "Ссылки #423"
+date: 2027-01-02T07:12:36+03:00
+image: https://static.juev.org/images/links.jpg
+tags:
+  - links
+---
+
+На этой неделе в подборке: размышления Армина Ронахера о концах и началах, тезис о том, что агенты не галлюцинируют, самописный генератор для публикации git-репозиториев и объявление смерти семантического версионирования.
+
+## 🤖 Агенты
+
+**[Endings and Beginnings | Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/)**
+Одного заголовка и краткого анонса недостаточно, чтобы описать статью без догадок.
+
+## 🤖 ИИ
+
+**[Agents Don’t Hallucinate | Armin Ronacher's Thoughts and Writings](https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/)**
+Одной строки «Models make stuff up, agents don’t care» недостаточно, чтобы описать содержание статьи и понять, какие именно выводы в ней обосновываются.
+
+## 💻 Разработка
+
+**[Publishing Git repos with a static site generator – alexwlchan](https://alexwlchan.net/2026/static-git/)**
+Статья описывает статический генератор страниц для публикации личного кода на собственном сайте. Он задуман как замена GitHub, но доступный фрагмент не раскрывает устройство генератора и его ограничения.
+
+## 🖥️ Инфраструктура
+
+**[Semantic Versioning is Dead - mike.daless.io](https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html)**
+Одного заголовка и краткого тезиса недостаточно, чтобы точно описать статью: автор призывает улучшать возможность обновления приложений или отключать их, но не раскрывает аргументы и контекст.
+
+## А ещё
+
+- [GitHub - K-cermak/K-Tasks at selfh.st · GitHub](https://github.com/K-cermak/K-Tasks?ref=selfh.st)
+- [Dumb things I did using LLMs](https://troubled.engineer/posts/dumb-things-i-did-using-llms/)
+- [Org Mode in the Age of AI | Franco Pasut Web Site](https://francopasut.netlify.app/post/org_mode_ia/)
+- [GitHub - alphaXiv/OpenResearch: Turn your coding agents into research agents · GitHub](https://github.com/alphaXiv/OpenResearch)
+- [Unsloth Dynamic 3.5 GGUFs | Unsloth Documentation](https://unsloth.ai/docs/basics/dynamic-3.0-ggufs/unsloth-dynamic-3.5-ggufs)
+- [Herdr: no two look alike](https://herdr.dev/)
+- [dd-eval Зима 2026: результаты L2–L5, Codex vs Agy vs OpenCode и SDLC — Deksden](https://deksden.com/dd-eval/2026-winter-start/eval)
+- [Getting started with open models · GitHub](https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0)
+- [Neon vs Opus: we measured what benchmarks can’t tell you | Devin](https://devin.ai/blog/neon-vs-opus)
+- [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/)
+- [nami: the declarative package manager for Linux and macOS](https://namios.dev/#)
+- [GitHub - huggingface/funes: Durable, searchable memory of your past agent sessions. · GitHub](https://github.com/huggingface/funes)
+- [GitHub - umi-eng/tailbone: A no-std Rust Tailscale/Headscale client. · GitHub](https://github.com/umi-eng/tailbone)
+- [How I use AI (Oct 2026) - Ben Stolovitz](https://ben.stolovitz.com/posts/how-use-ai-oct-2026/?aid=recwhmriUf76XbsrX)
+
+---
+
+За прошедшую неделю собрал 24 ссылки.
+
+Хорошей вам недели!
